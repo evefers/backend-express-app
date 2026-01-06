@@ -1,11 +1,11 @@
-import { Router } from "express";
-import {
-  createUser1,
-  deleteUser1,
-  getUsers1,
+import { Router }from "express";
+import { 
+    getUsers1,
+    createUser1,
+    deleteUser1
 } from "../../modules/users/users.controller.js";
 
-export const router = Router();
+export const router = Router()
 
 router.get("/", getUsers1);
 
